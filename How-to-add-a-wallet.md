@@ -33,3 +33,7 @@ You will find a description of all the required fields in `WalletAdapterType`.
 - `*.svg` files are turned into React Components by [svgr](https://react-svgr.com/) and [@svgr/rollup](https://www.npmjs.com/package/@svgr/rollup).  
 - Reef Knot uses circle icons at the moment, check other adapters for an example.  
 - You may want to add 2 icons: for dark and light color themes, or use the same icon for both cases.
+
+#### 5. Wallets List
+To arrive in the wallet connection modal, your wallet must be added to `@reef-knot/wallets-list`.
+Open `packages/wallets-list/src/ethereum.ts`, import your Wallet Adapter and add to the list.
