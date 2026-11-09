@@ -1,2 +1,1 @@
-Welcome to the Reef Knot wiki!
-The following documentation is WIP.
+The docs are in the [/docs](https://github.com/lidofinance/reef-knot/tree/main/docs) directory.
